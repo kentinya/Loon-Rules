@@ -1,0 +1,20 @@
+# 百度系 / Baidu
+# 搜索、网盘、地图、贴吧、文库、文心及公共资源
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,baidu.cn
+DOMAIN-SUFFIX,baidu.com.cn
+DOMAIN-SUFFIX,bdimg.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,bdstc.com
+DOMAIN-SUFFIX,bdydns.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,baidubce.com
+DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,baidubcr.com
+DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baidupan.com
+DOMAIN-SUFFIX,hao123.com
+DOMAIN-SUFFIX,hao123img.com
+DOMAIN-SUFFIX,nuomi.com
+DOMAIN-SUFFIX,baifubao.com
+DOMAIN-SUFFIX,duxiaoman.com
